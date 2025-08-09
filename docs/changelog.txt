@@ -1,0 +1,49 @@
+📜 NEXARA-CoreJSON – Changelog
+------------------------------
+
+Version: 1.0.0  
+Maintainer: MJ Ahmad  
+License: MIT  
+Last Updated: August 10, 2025
+
+  
+
+ ✅ v1.0.0 – Initial Release
+
+Date: 2025-08-10  
+Status: Stable  
+Highlights:
+
+   🧱 Added projectstructure.json  
+    → Modular directory logic for MJ-NEXARA systems
+    
+   🏛️ Added governancemodel.json  
+    → Ethical proposal lifecycle and role definitions
+    
+   📅 Added milestonetracker.json  
+    → Phase-wise progress tracking with ethical alignment
+    
+   👥 Added teamroles.json  
+    → Role boundaries and responsibilities for contributors
+    
+   📘 Added README.md  
+    → Overview, setup instructions, and contact links
+    
+   📚 Added usageguide.pdf  
+    → Detailed walkthrough of each template
+    
+   🧾 Added changelog.txt  
+    → Transparent version history and updates
+    
+
+  
+
+ 🔮 Upcoming in v1.1.0
+
+Planned Features:
+
+   🌐 JSON schema validation for all templates
+   🧬 Contributor onboarding flow (proofofintent.json)
+   📊 UI integration examples for Vercel deployment
+   🛠️ GitHub Actions workflow for auto-publishing
+   📦 Bundle release on Gumroad with tiered pricing
